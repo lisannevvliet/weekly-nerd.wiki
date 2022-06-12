@@ -46,7 +46,7 @@
 * https://scorenu.app
 
 # Vitaly Friedman
-* Geen hover, zelfs geen hover met een delay, altijd click.
+* Geen hover op navigatiebalk, zelfs geen hover met een delay, altijd click.
 * Zowel hover als click kan ook.
 * Boring is beter, horizontale navigatie is altijd goed.
 * Tekst niet te laag laten beginnen.
