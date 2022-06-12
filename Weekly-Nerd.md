@@ -91,4 +91,4 @@
 * Alt-teksten gebruiken om te beschrijven waarom een afbeelding daar is en wat het probeert te doen.
 
 # Rian Rietveld
-*De Weekly Nerd met Rian Rietveld heb ik niet kunnen bijwonen i.v.m. een Human Centered Design test met Eric.*
+*De Weekly Nerd van Rian Rietveld heb ik niet kunnen bijwonen i.v.m. een Human Centered Design test met Eric.*
