@@ -50,3 +50,10 @@
     * Kijken alleen naar featured project.
     * Experimenteer met veel verschillende technieken maar zorg ervoor dat je eerst de basis (HTML, CSS en vanilla JavaScript) goed onder de knie hebt.
     * Gebruik de tijd op school om alles uit te proberen, die tijd ga je later niet altijd meer krijgen. Again eerst de basis, later Svelte en React etc.
+
+# De Voorhoede
+- [ ] Teach lead Sjoerd en front-end (en een beetje back-end) developer Selwyn, beide oud-CMD'ers.
+- [ ] Geen designers of back-enders in dienst.
+- [ ] 20+ developers, groot kantoor in Amsterdam en klein kantoor in Delft.
+- [ ] Circe 5-6 teach leads.
+- [ ] Werken voornamelijk met frameworks.
