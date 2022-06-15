@@ -20,24 +20,22 @@
 
 # Fenna de Wilde
 * Brug tussen design en development.
-* Scroll animaties eerste project 6 weken.
+* Scroll animaties tijdens eerste project van 6 weken.
 * Geen images, maar HTML middels CMS typeface frame.
-* Script om te calculeren of de tekst zwart of wit is.
+* Script om te calculeren of de tekst zwart of wit moet worden.
 * Bucketlist reizen land of ride.
-* Moooi paper play.
-* Toegankelijkheid aangeklaagd.
-* Focus state zichtbaar.
-* Voice search.
-* Toegankelijkheid net zo belangrijk als mooi.
-* Generative art nu.
-* Harm van der dompel veranderende kunst.
-* Clever franke obv het weer.
-* Matt deslaurens.
-* P5.js creative coding library.
-* The coding train Daniel shiffman.
-* Creatieve stukjes code ok nieuwe dingen te leren.
+* Moooi paper play was aangeklaagd wegens te weinig toegankelijkheid, heeft zij verbeterd.
+* Focus state moet zichtbaar zijn.
+* Voice search toevoegen voor toegankelijkheid.
+* Toegankelijkheid net zo belangrijk als mooiheid.
+* Werkt nu aan generative art, zoals de veranderende kunst van Harm van der Dompel.
+* Clever Franke o.b.v. het weer.
+* Matt Deslaurens.
+* p5.js is een creative coding library.
+* YouTube-kanaal The Coding Train van Daniel Shiffman.
+* Creatieve stukjes code zijn goed om nieuwe dingen mee te leren.
 * Bakkenbaek.
-* Requestanimationframe niet scrollevent animeert beter.
+* requestAnimationFrame niet, scrollEvent animeert beter.
 
 # Krijn Hoetmer
 * Badminton scoreboard website via QR-code.
